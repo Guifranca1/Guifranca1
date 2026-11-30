@@ -2,7 +2,8 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
   <img src="assets/banner-light.webp" width="100%" alt="Guilherme França — Consultor de negócios orientado a dados · Controladoria, BI e eficiência operacional">
 </picture>
-
+<br>
+<br>
 Ajudo empresas de gestão hospitalar, alimentação escolar e food service a resolver
 problemas financeiros e operacionais com dados, de um jeito que o resultado possa ser medido.
 
@@ -77,6 +78,7 @@ Excel (Power Query, VBA) · JavaScript
 ## Fora do trabalho
 
 Sócio colaborador da AOCEANO (Associação Brasileira de Oceanografia) desde 2025.
+
 Me interesso por ecossistemas de mar profundo e leio muito sobre caos, estratégia e mercados.
 
 ## Contato
