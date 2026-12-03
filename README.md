@@ -24,6 +24,26 @@ operação também pelo lado do caixa.
 efficiency) for healthcare, school meals and food service companies.
 [CV in English](cv/Guilherme_Franca_CV_EN.pdf).*
 
+## Em destaque
+
+<a href="https://github.com/Guifranca1/transfer-entropy-portfolios"><img src="assets/destaque-transfer-entropy.webp" width="100%" alt="Riqueza acumulada de carteiras de variância mínima de 2001 a 2026: sem look-ahead, os métodos ficam praticamente empatados"></a>
+
+**[Transferência de entropia na construção de carteiras: revisão da minha monografia](https://github.com/Guifranca1/transfer-entropy-portfolios)**
+
+Voltei ao meu TCC (Insper, 2021) com olhar crítico. Auditei o código original, encontrei
+*look-ahead bias* e confirmei o erro com a base original da Bloomberg. Depois refiz o estudo
+com dados públicos: *backtest* sem informação futura de 2001 a 2026 e cinco etapas com
+hipóteses registradas antes dos cálculos, no S&P 500, na B3 e em 19 índices de bolsas.
+
+**O que encontrei:** sem informação futura, a transferência de entropia não melhorou nenhuma
+das carteiras testadas, e a conclusão original não se sustenta. Ela mede bem, porém, o fluxo
+de informação entre bolsas de fusos diferentes. No caminho, identifiquei um artefato no teste
+da TE de Rényi que cria 29% de arestas falsas, e a forma de corrigi-lo.
+
+<sub>Python · pandas · cvxpy · statsmodels · tigramite · pytest · Model Confidence Set, SPA e Deflated Sharpe Ratio</sub>
+
+[Repositório](https://github.com/Guifranca1/transfer-entropy-portfolios) · [Artigo (PDF)](https://github.com/Guifranca1/transfer-entropy-portfolios/blob/main/artigo.pdf) · [Monografia original](https://repositorio.insper.edu.br/entities/publication/39057915-d176-45f8-85cd-6bb69506fcd2)
+
 ## Cases
 
 > Versões generalizadas de projetos feitos para clientes: sem nome de empresa, de
@@ -52,15 +72,6 @@ efficiency) for healthcare, school meals and food service companies.
 </td>
 </tr>
 </table>
-
-## Pesquisa
-
-**Redes complexas via Transfer Entropy para formação de carteiras**
-
-Monografia, Insper (2021). Constrói redes de ativos com Lagged Effective Transfer
-Entropy (LETE) no lugar da covariância e compara as carteiras resultantes, com foco
-em períodos de alta volatilidade.
-[Ler a monografia](https://repositorio.insper.edu.br/entities/publication/39057915-d176-45f8-85cd-6bb69506fcd2)
 
 ## Projetos pessoais
 
